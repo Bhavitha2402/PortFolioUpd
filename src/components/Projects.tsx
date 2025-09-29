@@ -108,7 +108,7 @@ const Projects = () => {
 
                 {/* Action Buttons */}
                 <div className="flex gap-4">
-                  {project.title === "PortFolio" ? (
+                  {project.title === "PureCity" ? (
                     <>
                       <motion.button
                         whileHover={{ scale: 1.05 }}
